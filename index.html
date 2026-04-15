@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jungle - Eye Tracking Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="brand-title">JUNGLE</h1>
+            <p class="subtitle">MANTÉN LA MIRADA. 60 SEGUNDOS.</p>
+        </header>
+
+        <div class="video-wrapper">
+            <video id="webcam" autoplay playsinline></video>
+            <div id="status-overlay" class="overlay status-waiting">INICIANDO CÁMARA...</div>
+        </div>
+
+        <div class="timer-container">
+            <span id="timer">00.00</span>
+            <span class="seconds-label">SEG</span>
+        </div>
+
+        <div id="message" class="message">MIRA FIJAMENTE PARA COMENZAR</div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
